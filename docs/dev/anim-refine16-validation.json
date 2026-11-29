@@ -361,7 +361,7 @@
  },
  "Arc_Step_left_end": {
   "frames": 16,
-  "changed_tracks": 66,
+  "changed_tracks": 113,
   "changed_frame_range": [
    1,
    2
@@ -543,7 +543,7 @@
  },
  "Arc_Step_right_end": {
   "frames": 16,
-  "changed_tracks": 57,
+  "changed_tracks": 100,
   "changed_frame_range": [
    1,
    2

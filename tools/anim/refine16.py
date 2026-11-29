@@ -52,10 +52,12 @@ def load(name):
     for key, chunk, rx in (('rot', text[cut['m_RotationCurves']:cut['m_CompressedRotationCurves']], RQ),
                            ('pos', text[cut['m_PositionCurves']:cut['m_ScaleCurves']], RP)):
         for part in chunk.split('\n  - curve:')[1:]:
-            m = re.search(r'\n    path: (.*)', part)
-            bone = m.group(1).strip().strip("'") if m else ''
+            # Unity folds long paths onto continuation lines (deeper indent); join them with a space.
+            m = re.search(r'\n    path: (.*(?:\n      +\S.*)*)', part)
+            bone = ' '.join(line.strip() for line in m.group(1).split('\n')).strip("'") if m else ''
             a = np.array(rx.findall(part), dtype=float)
             if len(a):
+                assert bone not in clip[key], f'{name}: two {key} curves read as {bone!r}'
                 clip[key][bone] = a[:, 1:]
                 clip.setdefault('times', a[:, 0])
     clip['frames'] = len(clip['times'])
