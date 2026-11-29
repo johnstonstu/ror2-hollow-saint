@@ -32,3 +32,6 @@ docs/media/* -filter -diff -merge -text
 # plain files let any checkout build and rebuild the sound bank.
 art/audio/**/*.wav -filter -diff -merge -text
 art/audio/**/*.bnk -filter -diff -merge -text
+
+# Refined clips written by FoundationBundleBuilder16 stay out of LFS (the LFS budget is spent).
+HollowSaintUnityProject/Assets/HollowSaint/GameFoundation16/*.anim -filter -diff -merge -text
