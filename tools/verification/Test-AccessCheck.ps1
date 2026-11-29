@@ -10,12 +10,12 @@ $probePath = Join-Path $scratch 'Probe.dll'
 $game = [Mono.Cecil.ModuleDefinition]::CreateModule('RoR2', [Mono.Cecil.ModuleKind]::Dll)
 $target = [Mono.Cecil.TypeDefinition]::new('Fixture', 'Native', [Mono.Cecil.TypeAttributes]::Public, $game.TypeSystem.Object)
 $game.Types.Add($target)
-$field = [Mono.Cecil.FieldDefinition]::new('Value', ([Mono.Cecil.FieldAttributes]::Public -bor [Mono.Cecil.FieldAttributes]::Static), $game.TypeSystem.Int32)
+$field = [Mono.Cecil.FieldDefinition]::new('Value', ([Mono.Cecil.FieldAttributes]'Public, Static'), $game.TypeSystem.Int32)
 $target.Fields.Add($field)
 $probe = [Mono.Cecil.ModuleDefinition]::CreateModule('Probe', [Mono.Cecil.ModuleKind]::Dll)
 $caller = [Mono.Cecil.TypeDefinition]::new('Fixture', 'Caller', [Mono.Cecil.TypeAttributes]::Public, $probe.TypeSystem.Object)
 $probe.Types.Add($caller)
-$method = [Mono.Cecil.MethodDefinition]::new('Read', ([Mono.Cecil.MethodAttributes]::Public -bor [Mono.Cecil.MethodAttributes]::Static), $probe.TypeSystem.Void)
+$method = [Mono.Cecil.MethodDefinition]::new('Read', ([Mono.Cecil.MethodAttributes]'Public, Static'), $probe.TypeSystem.Void)
 $caller.Methods.Add($method)
 $il = $method.Body.GetILProcessor()
 $il.Emit([Mono.Cecil.Cil.OpCodes]::Ldsfld, $probe.ImportReference($field))
@@ -31,7 +31,7 @@ try {
     $game.Write($gamePath)
     Assert-Scan 0 'public native field'
     [void][IO.File]::ReadAllBytes($gamePath)
-    $field.Attributes = [Mono.Cecil.FieldAttributes]::Private -bor [Mono.Cecil.FieldAttributes]::Static
+    $field.Attributes = [Mono.Cecil.FieldAttributes]'Private, Static'
     $game.Write($gamePath)
     Assert-Scan 1 'private native field'
     [void][IO.File]::ReadAllBytes($gamePath)
