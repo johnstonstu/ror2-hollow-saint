@@ -1,0 +1,460 @@
+{
+  "candidates": [
+    {
+      "name": "ArcStepStartA",
+      "loop": false,
+      "seconds": 0.42,
+      "peak_dbfs": -10.46,
+      "rms_dbfs": -32.07,
+      "attack_ms": 1.1,
+      "below_200hz_pct": 14.0,
+      "centroid_hz": 3091
+    },
+    {
+      "name": "SpearThrowA",
+      "loop": false,
+      "seconds": 0.34,
+      "peak_dbfs": -9.9,
+      "rms_dbfs": -30.53,
+      "attack_ms": 7.0,
+      "below_200hz_pct": 19.8,
+      "centroid_hz": 3252
+    },
+    {
+      "name": "ElectrocuteA",
+      "loop": false,
+      "seconds": 0.5,
+      "peak_dbfs": -8.87,
+      "rms_dbfs": -31.94,
+      "attack_ms": 2.9,
+      "below_200hz_pct": 42.4,
+      "centroid_hz": 2068
+    },
+    {
+      "name": "ArcStepStartB",
+      "loop": false,
+      "seconds": 0.42,
+      "peak_dbfs": -10.46,
+      "rms_dbfs": -32.27,
+      "attack_ms": 35.2,
+      "below_200hz_pct": 16.4,
+      "centroid_hz": 2598
+    },
+    {
+      "name": "SpearThrowB",
+      "loop": false,
+      "seconds": 0.34,
+      "peak_dbfs": -9.9,
+      "rms_dbfs": -31.52,
+      "attack_ms": 7.0,
+      "below_200hz_pct": 18.6,
+      "centroid_hz": 3278
+    },
+    {
+      "name": "ElectrocuteB",
+      "loop": false,
+      "seconds": 0.5,
+      "peak_dbfs": -8.87,
+      "rms_dbfs": -31.37,
+      "attack_ms": 3.2,
+      "below_200hz_pct": 44.4,
+      "centroid_hz": 2026
+    },
+    {
+      "name": "ArcStepStartC",
+      "loop": false,
+      "seconds": 0.42,
+      "peak_dbfs": -10.46,
+      "rms_dbfs": -34.37,
+      "attack_ms": 7.8,
+      "below_200hz_pct": 13.6,
+      "centroid_hz": 2957
+    },
+    {
+      "name": "SpearThrowC",
+      "loop": false,
+      "seconds": 0.34,
+      "peak_dbfs": -9.9,
+      "rms_dbfs": -31.25,
+      "attack_ms": 6.7,
+      "below_200hz_pct": 20.5,
+      "centroid_hz": 3212
+    },
+    {
+      "name": "ElectrocuteC",
+      "loop": false,
+      "seconds": 0.5,
+      "peak_dbfs": -8.87,
+      "rms_dbfs": -31.28,
+      "attack_ms": 1.5,
+      "below_200hz_pct": 48.3,
+      "centroid_hz": 1925
+    },
+    {
+      "name": "AirJumpA",
+      "loop": false,
+      "seconds": 0.26,
+      "peak_dbfs": -12.4,
+      "rms_dbfs": -32.14,
+      "attack_ms": 10.4,
+      "below_200hz_pct": 0.0,
+      "centroid_hz": 2905
+    },
+    {
+      "name": "GazeForkHitA",
+      "loop": false,
+      "seconds": 0.16,
+      "peak_dbfs": -18.42,
+      "rms_dbfs": -40.06,
+      "attack_ms": 20.8,
+      "below_200hz_pct": 0.0,
+      "centroid_hz": 4532
+    },
+    {
+      "name": "AirJumpB",
+      "loop": false,
+      "seconds": 0.26,
+      "peak_dbfs": -13.16,
+      "rms_dbfs": -31.0,
+      "attack_ms": 2.4,
+      "below_200hz_pct": 0.0,
+      "centroid_hz": 2627
+    },
+    {
+      "name": "GazeForkHitB",
+      "loop": false,
+      "seconds": 0.16,
+      "peak_dbfs": -18.42,
+      "rms_dbfs": -39.49,
+      "attack_ms": 1.8,
+      "below_200hz_pct": 0.0,
+      "centroid_hz": 4264
+    },
+    {
+      "name": "GazeRise",
+      "loop": false,
+      "seconds": 0.7,
+      "peak_dbfs": -11.7,
+      "rms_dbfs": -33.0,
+      "attack_ms": 605.0,
+      "below_200hz_pct": 8.4,
+      "centroid_hz": 1997
+    },
+    {
+      "name": "GazeIgnite",
+      "loop": false,
+      "seconds": 0.95,
+      "peak_dbfs": -6.02,
+      "rms_dbfs": -27.84,
+      "attack_ms": 17.3,
+      "below_200hz_pct": 68.5,
+      "centroid_hz": 1391
+    },
+    {
+      "name": "GazeBeamLoop",
+      "loop": true,
+      "seconds": 2.0,
+      "peak_dbfs": -17.72,
+      "rms_dbfs": -34.85,
+      "attack_ms": 1293.6,
+      "below_200hz_pct": 76.2,
+      "centroid_hz": 968
+    },
+    {
+      "name": "GazeEnd",
+      "loop": false,
+      "seconds": 0.62,
+      "peak_dbfs": -13.15,
+      "rms_dbfs": -30.97,
+      "attack_ms": 25.4,
+      "below_200hz_pct": 58.2,
+      "centroid_hz": 1260
+    },
+    {
+      "name": "ArcBoltCastB",
+      "loop": false,
+      "seconds": 0.186,
+      "peak_dbfs": -14.88,
+      "rms_dbfs": -32.27,
+      "attack_ms": 75.1,
+      "below_200hz_pct": 2.0,
+      "centroid_hz": 2828
+    },
+    {
+      "name": "ArcBoltCastC",
+      "loop": false,
+      "seconds": 0.174,
+      "peak_dbfs": -16.42,
+      "rms_dbfs": -32.27,
+      "attack_ms": 42.7,
+      "below_200hz_pct": 1.7,
+      "centroid_hz": 2994
+    },
+    {
+      "name": "ChainHopB",
+      "loop": false,
+      "seconds": 0.192,
+      "peak_dbfs": -20.59,
+      "rms_dbfs": -36.96,
+      "attack_ms": 53.3,
+      "below_200hz_pct": 1.2,
+      "centroid_hz": 2973
+    },
+    {
+      "name": "ChainHopC",
+      "loop": false,
+      "seconds": 0.208,
+      "peak_dbfs": -19.77,
+      "rms_dbfs": -36.96,
+      "attack_ms": 28.0,
+      "below_200hz_pct": 1.4,
+      "centroid_hz": 2806
+    },
+    {
+      "name": "StaticTierB",
+      "loop": false,
+      "seconds": 0.133,
+      "peak_dbfs": -26.63,
+      "rms_dbfs": -41.06,
+      "attack_ms": 22.4,
+      "below_200hz_pct": 2.0,
+      "centroid_hz": 2215
+    },
+    {
+      "name": "StaticTierC",
+      "loop": false,
+      "seconds": 0.147,
+      "peak_dbfs": -26.59,
+      "rms_dbfs": -41.06,
+      "attack_ms": 26.2,
+      "below_200hz_pct": 3.7,
+      "centroid_hz": 1968
+    },
+    {
+      "name": "CircuitPulseB",
+      "loop": false,
+      "seconds": 0.267,
+      "peak_dbfs": -20.82,
+      "rms_dbfs": -36.39,
+      "attack_ms": 5.1,
+      "below_200hz_pct": 3.8,
+      "centroid_hz": 1919
+    },
+    {
+      "name": "CircuitPulseC",
+      "loop": false,
+      "seconds": 0.253,
+      "peak_dbfs": -19.53,
+      "rms_dbfs": -36.39,
+      "attack_ms": 9.5,
+      "below_200hz_pct": 3.7,
+      "centroid_hz": 2039
+    },
+    {
+      "name": "FootstepB",
+      "loop": false,
+      "seconds": 0.176,
+      "peak_dbfs": -21.74,
+      "rms_dbfs": -36.14,
+      "attack_ms": 3.0,
+      "below_200hz_pct": 32.5,
+      "centroid_hz": 408
+    },
+    {
+      "name": "FootstepC",
+      "loop": false,
+      "seconds": 0.165,
+      "peak_dbfs": -21.36,
+      "rms_dbfs": -36.14,
+      "attack_ms": 4.8,
+      "below_200hz_pct": 19.2,
+      "centroid_hz": 470
+    },
+    {
+      "name": "FootstepRunB",
+      "loop": false,
+      "seconds": 0.146,
+      "peak_dbfs": -21.49,
+      "rms_dbfs": -35.51,
+      "attack_ms": 6.5,
+      "below_200hz_pct": 27.2,
+      "centroid_hz": 463
+    },
+    {
+      "name": "FootstepRunC",
+      "loop": false,
+      "seconds": 0.155,
+      "peak_dbfs": -19.84,
+      "rms_dbfs": -35.51,
+      "attack_ms": 9.1,
+      "below_200hz_pct": 12.2,
+      "centroid_hz": 502
+    },
+    {
+      "name": "BoltImpactB",
+      "loop": false,
+      "seconds": 0.192,
+      "peak_dbfs": -22.31,
+      "rms_dbfs": -38.68,
+      "attack_ms": 53.3,
+      "below_200hz_pct": 1.2,
+      "centroid_hz": 2973
+    },
+    {
+      "name": "BoltImpactC",
+      "loop": false,
+      "seconds": 0.208,
+      "peak_dbfs": -21.49,
+      "rms_dbfs": -38.68,
+      "attack_ms": 28.0,
+      "below_200hz_pct": 1.4,
+      "centroid_hz": 2806
+    }
+  ],
+  "shipped_for_comparison": [
+    {
+      "name": "ArcStepStart",
+      "seconds": 0.25,
+      "peak_dbfs": -13.98,
+      "rms_dbfs": -28.73,
+      "attack_ms": 124.8,
+      "below_200hz_pct": 2.7,
+      "centroid_hz": 2054
+    },
+    {
+      "name": "SpearThrow",
+      "seconds": 0.28,
+      "peak_dbfs": -13.15,
+      "rms_dbfs": -26.26,
+      "attack_ms": 118.6,
+      "below_200hz_pct": 3.3,
+      "centroid_hz": 2036
+    },
+    {
+      "name": "AirJump",
+      "seconds": 0.3,
+      "peak_dbfs": -14.42,
+      "rms_dbfs": -27.36,
+      "attack_ms": 119.9,
+      "below_200hz_pct": 3.7,
+      "centroid_hz": 2051
+    },
+    {
+      "name": "Electrocute",
+      "seconds": 0.35,
+      "peak_dbfs": -12.77,
+      "rms_dbfs": -28.99,
+      "attack_ms": 30.4,
+      "below_200hz_pct": 3.5,
+      "centroid_hz": 2063
+    }
+  ],
+  "audition_compare": [
+    {
+      "seconds": 0.0,
+      "cue": "ArcStepStart shipped"
+    },
+    {
+      "seconds": 0.7,
+      "cue": "ArcStepStart shipped"
+    },
+    {
+      "seconds": 1.85,
+      "cue": "ArcStepStart proposed A"
+    },
+    {
+      "seconds": 2.72,
+      "cue": "ArcStepStart proposed B"
+    },
+    {
+      "seconds": 3.59,
+      "cue": "ArcStepStart proposed C"
+    },
+    {
+      "seconds": 5.26,
+      "cue": "SpearThrow shipped"
+    },
+    {
+      "seconds": 5.99,
+      "cue": "SpearThrow shipped"
+    },
+    {
+      "seconds": 7.17,
+      "cue": "SpearThrow proposed A"
+    },
+    {
+      "seconds": 7.96,
+      "cue": "SpearThrow proposed B"
+    },
+    {
+      "seconds": 8.75,
+      "cue": "SpearThrow proposed C"
+    },
+    {
+      "seconds": 10.34,
+      "cue": "AirJump shipped"
+    },
+    {
+      "seconds": 11.09,
+      "cue": "AirJump shipped"
+    },
+    {
+      "seconds": 12.29,
+      "cue": "AirJump proposed A"
+    },
+    {
+      "seconds": 13.0,
+      "cue": "AirJump proposed B"
+    },
+    {
+      "seconds": 14.51,
+      "cue": "Electrocute shipped"
+    },
+    {
+      "seconds": 15.31,
+      "cue": "Electrocute shipped"
+    },
+    {
+      "seconds": 16.56,
+      "cue": "Electrocute proposed A"
+    },
+    {
+      "seconds": 17.51,
+      "cue": "Electrocute proposed B"
+    },
+    {
+      "seconds": 18.46,
+      "cue": "Electrocute proposed C"
+    }
+  ],
+  "audition_in_context": [
+    {
+      "seconds": 0.0,
+      "cue": "Arc Bolt x8, shipped (one sample)"
+    },
+    {
+      "seconds": 4.5,
+      "cue": "Arc Bolt x8, three takes"
+    },
+    {
+      "seconds": 9.0,
+      "cue": "Run footsteps x10, shipped"
+    },
+    {
+      "seconds": 12.8,
+      "cue": "Run footsteps x10, three takes"
+    },
+    {
+      "seconds": 16.6,
+      "cue": "Static tick x8, shipped"
+    },
+    {
+      "seconds": 19.4,
+      "cue": "Static tick x8, three takes"
+    },
+    {
+      "seconds": 22.4,
+      "cue": "Gaze: rise, ignite, beam loop with fork hits, end"
+    }
+  ]
+}

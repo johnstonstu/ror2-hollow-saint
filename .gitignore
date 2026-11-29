@@ -88,3 +88,6 @@ art/audio/hollow-saint-audition-v08.wav
 
 # Local editor settings
 .vscode/
+
+# Regenerable listening candidates: python tools/audio/feel_pass.py
+art/audio/candidates/**/*.wav
