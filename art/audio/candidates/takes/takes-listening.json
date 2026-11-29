@@ -1,0 +1,222 @@
+[
+  {
+    "seconds": 0.0,
+    "cue": "ArcBoltCast",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 1.81,
+    "cue": "ArcBoltCast",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 3.63,
+    "cue": "ChainHop",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 5.59,
+    "cue": "ChainHop",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 7.54,
+    "cue": "BoltImpact",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 9.58,
+    "cue": "BoltImpact",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 11.62,
+    "cue": "StaticTier",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 13.38,
+    "cue": "StaticTier",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 15.14,
+    "cue": "ChargeTick",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 17.25,
+    "cue": "ChargeTick",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 19.35,
+    "cue": "Electrocute",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 22.41,
+    "cue": "Electrocute",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 25.46,
+    "cue": "CircuitPulse",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 27.86,
+    "cue": "CircuitPulse",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 30.25,
+    "cue": "Footstep",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 32.04,
+    "cue": "Footstep",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 33.83,
+    "cue": "FootstepRun",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 35.6,
+    "cue": "FootstepRun",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 37.37,
+    "cue": "Land",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 40.03,
+    "cue": "Land",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 42.69,
+    "cue": "AirJump",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 45.38,
+    "cue": "AirJump",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 48.06,
+    "cue": "ArcStepStart",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 50.38,
+    "cue": "ArcStepStart",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 52.7,
+    "cue": "ArcStepEnd",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 54.66,
+    "cue": "ArcStepEnd",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 56.61,
+    "cue": "ArcStepCrackle",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 58.72,
+    "cue": "ArcStepCrackle",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 60.82,
+    "cue": "SpearThrow",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 63.36,
+    "cue": "SpearThrow",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 65.9,
+    "cue": "SpearImpact",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 70.78,
+    "cue": "SpearImpact",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 75.65,
+    "cue": "SpearStruck",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 78.69,
+    "cue": "SpearStruck",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 81.72,
+    "cue": "SpearPulse",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 83.52,
+    "cue": "SpearPulse",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 85.32,
+    "cue": "SpearCatch",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 87.62,
+    "cue": "SpearCatch",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 89.92,
+    "cue": "ThunderRelease",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 92.17,
+    "cue": "ThunderRelease",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 94.42,
+    "cue": "ThunderStrike",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 101.52,
+    "cue": "ThunderStrike",
+    "version": "three takes x8"
+  },
+  {
+    "seconds": 108.62,
+    "cue": "SpearBurst",
+    "version": "shipped x8"
+  },
+  {
+    "seconds": 114.32,
+    "cue": "SpearBurst",
+    "version": "three takes x8"
+  }
+]

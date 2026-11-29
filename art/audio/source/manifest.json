@@ -376,5 +376,401 @@
     "peak_dbfs": -23.0,
     "rms_dbfs": -43.81,
     "source": "Original synthesis plus original ChainHop/ThunderRelease/SpearThrow"
+  },
+  {
+    "name": "ArcBoltCast2",
+    "event": "Play_HS_ArcBoltCast2",
+    "seconds": 0.18,
+    "loop": false,
+    "peak_dbfs": -15.02,
+    "rms_dbfs": -32.27,
+    "source": "shipped recipe, new seed, -55 cents"
+  },
+  {
+    "name": "ArcBoltCast3",
+    "event": "Play_HS_ArcBoltCast3",
+    "seconds": 0.18,
+    "loop": false,
+    "peak_dbfs": -16.27,
+    "rms_dbfs": -32.27,
+    "source": "shipped recipe, new seed, +60 cents"
+  },
+  {
+    "name": "ChainHop2",
+    "event": "Play_HS_ChainHop2",
+    "seconds": 0.2,
+    "loop": false,
+    "peak_dbfs": -20.41,
+    "rms_dbfs": -36.96,
+    "source": "shipped recipe, new seed, +70 cents"
+  },
+  {
+    "name": "ChainHop3",
+    "event": "Play_HS_ChainHop3",
+    "seconds": 0.2,
+    "loop": false,
+    "peak_dbfs": -19.93,
+    "rms_dbfs": -36.96,
+    "source": "shipped recipe, new seed, -65 cents"
+  },
+  {
+    "name": "BoltImpact2",
+    "event": "Play_HS_BoltImpact2",
+    "seconds": 0.28,
+    "loop": false,
+    "peak_dbfs": -22.14,
+    "rms_dbfs": -40.14,
+    "source": "ChainHop take at 0.82 gain"
+  },
+  {
+    "name": "BoltImpact3",
+    "event": "Play_HS_BoltImpact3",
+    "seconds": 0.28,
+    "loop": false,
+    "peak_dbfs": -21.66,
+    "rms_dbfs": -40.14,
+    "source": "ChainHop take at 0.82 gain"
+  },
+  {
+    "name": "StaticTier2",
+    "event": "Play_HS_StaticTier2",
+    "seconds": 0.14,
+    "loop": false,
+    "peak_dbfs": -26.41,
+    "rms_dbfs": -41.07,
+    "source": "shipped recipe, new seed, +90 cents"
+  },
+  {
+    "name": "StaticTier3",
+    "event": "Play_HS_StaticTier3",
+    "seconds": 0.14,
+    "loop": false,
+    "peak_dbfs": -26.79,
+    "rms_dbfs": -41.07,
+    "source": "shipped recipe, new seed, -80 cents"
+  },
+  {
+    "name": "ChargeTick2",
+    "event": "Play_HS_ChargeTick2",
+    "seconds": 0.22,
+    "loop": false,
+    "peak_dbfs": -18.06,
+    "rms_dbfs": -37.24,
+    "source": "shipped recipe, new seed, +60 cents"
+  },
+  {
+    "name": "ChargeTick3",
+    "event": "Play_HS_ChargeTick3",
+    "seconds": 0.22,
+    "loop": false,
+    "peak_dbfs": -21.81,
+    "rms_dbfs": -37.04,
+    "source": "shipped recipe, new seed, -70 cents"
+  },
+  {
+    "name": "Electrocute2",
+    "event": "Play_HS_Electrocute2",
+    "seconds": 0.35,
+    "loop": false,
+    "peak_dbfs": -13.32,
+    "rms_dbfs": -28.99,
+    "source": "shipped recipe, new seed, -50 cents"
+  },
+  {
+    "name": "Electrocute3",
+    "event": "Play_HS_Electrocute3",
+    "seconds": 0.35,
+    "loop": false,
+    "peak_dbfs": -14.08,
+    "rms_dbfs": -28.99,
+    "source": "shipped recipe, new seed, +55 cents"
+  },
+  {
+    "name": "CircuitPulse2",
+    "event": "Play_HS_CircuitPulse2",
+    "seconds": 0.26,
+    "loop": false,
+    "peak_dbfs": -20.94,
+    "rms_dbfs": -36.39,
+    "source": "shipped recipe, new seed, -45 cents"
+  },
+  {
+    "name": "CircuitPulse3",
+    "event": "Play_HS_CircuitPulse3",
+    "seconds": 0.26,
+    "loop": false,
+    "peak_dbfs": -19.41,
+    "rms_dbfs": -36.39,
+    "source": "shipped recipe, new seed, +50 cents"
+  },
+  {
+    "name": "Footstep2",
+    "event": "Play_HS_Footstep2",
+    "seconds": 0.17,
+    "loop": false,
+    "peak_dbfs": -21.88,
+    "rms_dbfs": -36.15,
+    "source": "shipped recipe, new seed, -60 cents"
+  },
+  {
+    "name": "Footstep3",
+    "event": "Play_HS_Footstep3",
+    "seconds": 0.17,
+    "loop": false,
+    "peak_dbfs": -21.19,
+    "rms_dbfs": -36.14,
+    "source": "shipped recipe, new seed, +55 cents"
+  },
+  {
+    "name": "FootstepRun2",
+    "event": "Play_HS_FootstepRun2",
+    "seconds": 0.15,
+    "loop": false,
+    "peak_dbfs": -21.38,
+    "rms_dbfs": -35.51,
+    "source": "shipped recipe, new seed, +50 cents"
+  },
+  {
+    "name": "FootstepRun3",
+    "event": "Play_HS_FootstepRun3",
+    "seconds": 0.15,
+    "loop": false,
+    "peak_dbfs": -19.95,
+    "rms_dbfs": -35.51,
+    "source": "shipped recipe, new seed, -55 cents"
+  },
+  {
+    "name": "Land2",
+    "event": "Play_HS_Land2",
+    "seconds": 0.3,
+    "loop": false,
+    "peak_dbfs": -19.31,
+    "rms_dbfs": -35.54,
+    "source": "shipped recipe, new seed, -50 cents"
+  },
+  {
+    "name": "Land3",
+    "event": "Play_HS_Land3",
+    "seconds": 0.3,
+    "loop": false,
+    "peak_dbfs": -19.37,
+    "rms_dbfs": -35.53,
+    "source": "shipped recipe, new seed, +45 cents"
+  },
+  {
+    "name": "AirJump2",
+    "event": "Play_HS_AirJump2",
+    "seconds": 0.3,
+    "loop": false,
+    "peak_dbfs": -14.14,
+    "rms_dbfs": -27.36,
+    "source": "shipped recipe, new seed, +55 cents"
+  },
+  {
+    "name": "AirJump3",
+    "event": "Play_HS_AirJump3",
+    "seconds": 0.3,
+    "loop": false,
+    "peak_dbfs": -13.43,
+    "rms_dbfs": -27.36,
+    "source": "shipped recipe, new seed, -60 cents"
+  },
+  {
+    "name": "ArcStepStart2",
+    "event": "Play_HS_ArcStepStart2",
+    "seconds": 0.25,
+    "loop": false,
+    "peak_dbfs": -15.13,
+    "rms_dbfs": -28.73,
+    "source": "shipped recipe, new seed, -45 cents"
+  },
+  {
+    "name": "ArcStepStart3",
+    "event": "Play_HS_ArcStepStart3",
+    "seconds": 0.25,
+    "loop": false,
+    "peak_dbfs": -14.8,
+    "rms_dbfs": -28.73,
+    "source": "shipped recipe, new seed, +50 cents"
+  },
+  {
+    "name": "ArcStepEnd2",
+    "event": "Play_HS_ArcStepEnd2",
+    "seconds": 0.2,
+    "loop": false,
+    "peak_dbfs": -19.63,
+    "rms_dbfs": -31.72,
+    "source": "shipped recipe, new seed, +50 cents"
+  },
+  {
+    "name": "ArcStepEnd3",
+    "event": "Play_HS_ArcStepEnd3",
+    "seconds": 0.2,
+    "loop": false,
+    "peak_dbfs": -17.21,
+    "rms_dbfs": -31.72,
+    "source": "shipped recipe, new seed, -45 cents"
+  },
+  {
+    "name": "ArcStepCrackle2",
+    "event": "Play_HS_ArcStepCrackle2",
+    "seconds": 0.22,
+    "loop": false,
+    "peak_dbfs": -22.97,
+    "rms_dbfs": -43.81,
+    "source": "shipped audio, +70 cents"
+  },
+  {
+    "name": "ArcStepCrackle3",
+    "event": "Play_HS_ArcStepCrackle3",
+    "seconds": 0.22,
+    "loop": false,
+    "peak_dbfs": -23.07,
+    "rms_dbfs": -43.81,
+    "source": "shipped audio, -60 cents"
+  },
+  {
+    "name": "SpearThrow2",
+    "event": "Play_HS_SpearThrow2",
+    "seconds": 0.28,
+    "loop": false,
+    "peak_dbfs": -12.7,
+    "rms_dbfs": -26.26,
+    "source": "shipped recipe, new seed, -40 cents"
+  },
+  {
+    "name": "SpearThrow3",
+    "event": "Play_HS_SpearThrow3",
+    "seconds": 0.28,
+    "loop": false,
+    "peak_dbfs": -13.23,
+    "rms_dbfs": -26.26,
+    "source": "shipped recipe, new seed, +45 cents"
+  },
+  {
+    "name": "SpearImpact2",
+    "event": "Play_HS_SpearImpact2",
+    "seconds": 0.6,
+    "loop": false,
+    "peak_dbfs": -4.16,
+    "rms_dbfs": -19.23,
+    "source": "shipped audio, -45 cents"
+  },
+  {
+    "name": "SpearImpact3",
+    "event": "Play_HS_SpearImpact3",
+    "seconds": 0.6,
+    "loop": false,
+    "peak_dbfs": -3.94,
+    "rms_dbfs": -19.23,
+    "source": "shipped audio, +40 cents"
+  },
+  {
+    "name": "SpearStruck2",
+    "event": "Play_HS_SpearStruck2",
+    "seconds": 0.35,
+    "loop": false,
+    "peak_dbfs": -9.89,
+    "rms_dbfs": -34.87,
+    "source": "shipped recipe, new seed, +60 cents"
+  },
+  {
+    "name": "SpearStruck3",
+    "event": "Play_HS_SpearStruck3",
+    "seconds": 0.35,
+    "loop": false,
+    "peak_dbfs": -12.7,
+    "rms_dbfs": -34.87,
+    "source": "shipped recipe, new seed, -55 cents"
+  },
+  {
+    "name": "SpearPulse2",
+    "event": "Play_HS_SpearPulse2",
+    "seconds": 0.18,
+    "loop": false,
+    "peak_dbfs": -24.88,
+    "rms_dbfs": -45.43,
+    "source": "shipped recipe, new seed, +70 cents"
+  },
+  {
+    "name": "SpearPulse3",
+    "event": "Play_HS_SpearPulse3",
+    "seconds": 0.18,
+    "loop": false,
+    "peak_dbfs": -24.91,
+    "rms_dbfs": -45.43,
+    "source": "shipped recipe, new seed, -65 cents"
+  },
+  {
+    "name": "SpearCatch2",
+    "event": "Play_HS_SpearCatch2",
+    "seconds": 0.25,
+    "loop": false,
+    "peak_dbfs": -11.84,
+    "rms_dbfs": -33.73,
+    "source": "shipped recipe, new seed, -50 cents"
+  },
+  {
+    "name": "SpearCatch3",
+    "event": "Play_HS_SpearCatch3",
+    "seconds": 0.25,
+    "loop": false,
+    "peak_dbfs": -13.13,
+    "rms_dbfs": -33.73,
+    "source": "shipped recipe, new seed, +50 cents"
+  },
+  {
+    "name": "ThunderRelease2",
+    "event": "Play_HS_ThunderRelease2",
+    "seconds": 0.24,
+    "loop": false,
+    "peak_dbfs": -14.85,
+    "rms_dbfs": -36.12,
+    "source": "shipped recipe, new seed, -55 cents"
+  },
+  {
+    "name": "ThunderRelease3",
+    "event": "Play_HS_ThunderRelease3",
+    "seconds": 0.24,
+    "loop": false,
+    "peak_dbfs": -13.91,
+    "rms_dbfs": -36.12,
+    "source": "shipped recipe, new seed, +60 cents"
+  },
+  {
+    "name": "ThunderStrike2",
+    "event": "Play_HS_ThunderStrike2",
+    "seconds": 2.4,
+    "loop": false,
+    "peak_dbfs": -9.1,
+    "rms_dbfs": -25.99,
+    "source": "shipped audio, -60 cents"
+  },
+  {
+    "name": "ThunderStrike3",
+    "event": "Play_HS_ThunderStrike3",
+    "seconds": 2.4,
+    "loop": false,
+    "peak_dbfs": -8.87,
+    "rms_dbfs": -25.99,
+    "source": "shipped audio, +50 cents"
+  },
+  {
+    "name": "SpearBurst2",
+    "event": "Play_HS_SpearBurst2",
+    "seconds": 1.0,
+    "loop": false,
+    "peak_dbfs": -4.6,
+    "rms_dbfs": -18.64,
+    "source": "shipped audio, -45 cents"
+  },
+  {
+    "name": "SpearBurst3",
+    "event": "Play_HS_SpearBurst3",
+    "seconds": 1.0,
+    "loop": false,
+    "peak_dbfs": -4.37,
+    "rms_dbfs": -18.64,
+    "source": "shipped audio, +45 cents"
   }
 ]

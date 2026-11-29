@@ -4,6 +4,31 @@ Mostly original deterministic synthesis, mono PCM16 at 48 kHz. Soft filtered
 footfalls, airy glide, restrained electrical Circuit and attack accents are
 starting levels for gameplay mixing.
 
+## Variation pass (after 1.3.2)
+
+Every cue used to be a single sample with no pitch or volume variation. `tools/audio/sound_takes.py`
+adds takes 2 and 3 for the 22 one-shots that repeat (Arc Bolt cast and impact, chain hop, Static
+tick, charge tick, Electrocute, Circuit pulse, footsteps, landing, air jump, Arc Step, spear
+throw/impact/struck/pulse/catch/burst, thunder release and strike). Take 1 is the shipped media and
+event, unchanged. Takes reuse the cue's own recipe with a new seed, or the shipped audio where it
+no longer matches a recipe, shifted 40 to 90 cents and matched to take 1's length and loudness.
+`KitSfx.Take` picks a take at random and never repeats the previous one; vanilla fallbacks are
+untouched. Gaze load and surge cues keep one take because their pitch is the charge readout.
+The charged spear release and Orb throw are not varied yet (their lifecycle checks pin event names).
+
+```powershell
+python tools/audio/sound_takes.py prepare <1.3.2-bank-copy>   # already applied to the checked-in project
+WwiseConsole.exe generate-soundbank <absolute .wproj> --platform Windows --bank HollowSaint --save --no-source-control --header-file
+python tools/audio/sound_takes.py check <1.3.2-bank-copy>
+python tools/audio/check_bank.py
+```
+
+`sound-takes-validation.json` records that all earlier media and routing objects are byte-identical.
+`candidates/takes/takes-listening.wav` (generated, not committed) plays each cue eight times as one
+sample and then eight times with the takes shuffled. `candidates/feel-pass/` holds unshipped ideas
+from the same review (front-loaded dash/throw cues, a heavier Electrocute, original Gaze beam sounds).
+Audio files are plain git files, not LFS (see `.gitattributes`).
+
 ## 1.3.2 Orb and dash follow-up
 
 The current bank adds four isolated original cues: `OrbChargeStart` (0.55 s

@@ -30,4 +30,5 @@ docs/media/* -filter -diff -merge -text
 
 # Audio stays out of LFS (about 8 MB in total): the LFS budget is spent on Unity .anim clips, and
 # plain files let any checkout build and rebuild the sound bank.
-art/audio/** -filter -diff -merge -text
+art/audio/**/*.wav -filter -diff -merge -text
+art/audio/**/*.bnk -filter -diff -merge -text
