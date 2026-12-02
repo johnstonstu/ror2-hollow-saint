@@ -6,6 +6,7 @@
     "tools/CircuitDwellChecks/CircuitDwellChecks.csproj",
     "tools/CrimsonVisualChecks/CrimsonVisualChecks.csproj",
     "tools/CrownMountChecks/CrownMountChecks.csproj",
+    "tools/ValueFloorChecks/ValueFloorChecks.csproj",
     "tools/GazeAssetFailureChecks/GazeAssetFailureChecks.csproj",
     "tools/GazeFuelChecks/GazeFuelChecks.csproj",
     "tools/GazeHudChecks/GazeHudChecks.csproj",
