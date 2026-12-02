@@ -27,3 +27,11 @@ docs/media/* -filter -diff -merge -text
 
 # Unity generated animation clips (large YAML)
 *.anim filter=lfs diff=lfs merge=lfs -text
+
+# Audio stays out of LFS (about 8 MB in total): the LFS budget is spent on Unity .anim clips, and
+# plain files let any checkout build and rebuild the sound bank.
+art/audio/**/*.wav -filter -diff -merge -text
+art/audio/**/*.bnk -filter -diff -merge -text
+
+# Refined clips written by FoundationBundleBuilder16 stay out of LFS (the LFS budget is spent).
+HollowSaintUnityProject/Assets/HollowSaint/GameFoundation16/*.anim -filter -diff -merge -text

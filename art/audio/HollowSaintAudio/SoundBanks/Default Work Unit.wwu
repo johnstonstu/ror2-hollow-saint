@@ -65,6 +65,50 @@
 						<ObjectRef Name="Stop_HS_OrbChargeLoop" ID="{3457F8F6-131F-562A-A7CA-8578C8A31318}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
 						<ObjectRef Name="Play_HS_OrbThrow" ID="{E5342A9B-2AB5-587D-B523-E3F29A0C7FA3}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
 						<ObjectRef Name="Play_HS_ArcStepCrackle" ID="{3E1EA08E-5FB9-5CF9-8181-BBFFBA47517B}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ArcBoltCast2" ID="{D653CDB7-498E-5085-A8BD-FB6BE2C027BC}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ArcBoltCast3" ID="{C89A0952-71D4-5768-87DC-50928776349A}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ChainHop2" ID="{E706CD6F-9962-5462-A8BD-697B733CE653}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ChainHop3" ID="{F01C202B-26E4-58A7-9CFA-2BD43A83E4C0}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_BoltImpact2" ID="{D11B57E8-42BF-58E7-AC4F-D6DB3A64E991}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_BoltImpact3" ID="{4B3731F6-4694-5B4E-8A80-7D5E2B922E18}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_StaticTier2" ID="{13203163-6CDE-5393-A003-E4F372D44EEE}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_StaticTier3" ID="{F4E99EEA-244F-5CA6-8045-B003E9EDEDAE}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ChargeTick2" ID="{D7612232-FEF9-5AF4-BAD2-413BC9B9E82A}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ChargeTick3" ID="{0005BA23-9312-5492-9612-60C30C91FDEB}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_Electrocute2" ID="{B966A31A-0505-5389-A847-5E193139CD80}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_Electrocute3" ID="{22567037-1550-50A1-8165-9F21E1E06790}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_CircuitPulse2" ID="{EB690AF4-425D-5715-9A5F-A842B87F7A1D}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_CircuitPulse3" ID="{679F4171-15F7-5250-8F3C-065E414B970A}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_Footstep2" ID="{19113A12-9A20-553F-9F56-48E546AB5EA3}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_Footstep3" ID="{3E91CC12-8823-52B2-A1BA-BD7F30D92189}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_FootstepRun2" ID="{5AB921EE-81B7-5D6E-8F6C-F3EA3221E6CC}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_FootstepRun3" ID="{FC6CA29A-52CF-5F20-B838-1B2D6E1D4144}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_Land2" ID="{8018EBDE-338B-5F9E-B940-CE1EE066DC24}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_Land3" ID="{6D907281-3655-587A-8027-A2177F6E3C76}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_AirJump2" ID="{7C950660-E67B-50AA-A6CE-FA7538D713E7}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_AirJump3" ID="{B74CD78C-FD93-507E-833C-C40E054B4553}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ArcStepStart2" ID="{BC6C1B32-D593-55C1-91FF-69CABB37327A}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ArcStepStart3" ID="{1C8A20B0-0ABD-58BF-95C3-E591CD7ED406}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ArcStepEnd2" ID="{FD8EEC35-748F-5460-8814-64C11835FF0B}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ArcStepEnd3" ID="{1759CD5C-3ADB-5F8C-84F3-1B244CDDBFE8}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ArcStepCrackle2" ID="{DD06E78B-A2D4-5D48-9C0F-DAC9CA820DB2}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ArcStepCrackle3" ID="{03EF57E8-66DA-5BD3-A0D4-8B501E7EA325}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearThrow2" ID="{CF41E589-0140-5EBA-8CD9-53B95B386F43}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearThrow3" ID="{950340FD-BB03-5F8D-A956-2624B0681AA4}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearImpact2" ID="{6249D644-6663-5D19-928F-59F847621DBB}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearImpact3" ID="{6F7D20A1-E371-51D3-A3E9-249FFEA98E12}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearStruck2" ID="{C661EBEF-6C20-510E-9AFB-72120B0BD8CC}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearStruck3" ID="{415E4745-B8F6-5B51-8BB5-7C766EFAA6E1}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearPulse2" ID="{398659B9-6A0E-59A5-AA91-D8DD7A950F09}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearPulse3" ID="{16242B57-5C6E-56CE-8667-EA3439149D3D}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearCatch2" ID="{5A84DE31-A82A-596D-B742-19A1E4ADCD60}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearCatch3" ID="{129CF809-CBA0-5487-9116-88C6AB1B0B88}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ThunderRelease2" ID="{9B5C5742-ADE1-55BD-8B0E-4A075DF97DDB}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ThunderRelease3" ID="{870C96FE-7DC4-50C0-9268-F40033792DBD}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ThunderStrike2" ID="{853281A9-C4B2-5BE7-AFB5-D9307DB8E0E2}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_ThunderStrike3" ID="{211799FD-E629-52DA-8163-2E4721FE9229}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearBurst2" ID="{FEDB1F96-CA56-5EBC-9C7C-696A945BE498}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
+						<ObjectRef Name="Play_HS_SpearBurst3" ID="{B92E98E3-842A-5294-970E-FC2066F0413D}" WorkUnitID="{35F29809-8466-4069-AAD8-7D6B659627A3}" Origin="Manual" Filter="7" />
 					</ObjectInclusionList>
 					<ObjectExclusionList />
 					<GameSyncExclusionList />

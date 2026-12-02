@@ -860,6 +860,622 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_HS_ArcBoltCast2" ID="{D653CDB7-498E-5085-A8BD-FB6BE2C027BC}">
+					<ChildrenList>
+						<Action Name="" ID="{92638ACA-D0E1-577D-AC77-36D413F22E06}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ArcBoltCast2" ID="{62BFA793-8672-52EA-8F9B-B59DEB0464A1}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ArcBoltCast3" ID="{C89A0952-71D4-5768-87DC-50928776349A}">
+					<ChildrenList>
+						<Action Name="" ID="{0140D143-46F8-5D3E-BDC6-604CC08D7C77}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ArcBoltCast3" ID="{DF312840-E531-5853-9A02-DF70B9655E76}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ChainHop2" ID="{E706CD6F-9962-5462-A8BD-697B733CE653}">
+					<ChildrenList>
+						<Action Name="" ID="{B9281D7F-2468-5A45-B62D-D36388D5F93A}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ChainHop2" ID="{4F7AE001-51F8-5D1A-A049-17613C359ED7}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ChainHop3" ID="{F01C202B-26E4-58A7-9CFA-2BD43A83E4C0}">
+					<ChildrenList>
+						<Action Name="" ID="{7909FA77-2FEC-5CA9-9F1A-9C02094DB25E}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ChainHop3" ID="{783A8281-08D8-55AD-9F54-28C065DBAF39}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_BoltImpact2" ID="{D11B57E8-42BF-58E7-AC4F-D6DB3A64E991}">
+					<ChildrenList>
+						<Action Name="" ID="{B17C15B1-86B7-5431-9631-F33D0DE70837}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_BoltImpact2" ID="{F5DD572C-76E7-5BFC-BDF3-F0DA1F81AF93}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_BoltImpact3" ID="{4B3731F6-4694-5B4E-8A80-7D5E2B922E18}">
+					<ChildrenList>
+						<Action Name="" ID="{8F961A9F-67B0-59BE-B8ED-2C1DC2DCD6AA}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_BoltImpact3" ID="{674B8AED-7797-54D3-8078-63FB503FE90D}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_StaticTier2" ID="{13203163-6CDE-5393-A003-E4F372D44EEE}">
+					<ChildrenList>
+						<Action Name="" ID="{E3F9BDE5-EF1F-58BA-B55F-E12E8F604DB9}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_StaticTier2" ID="{C5AFCF02-7BB4-551C-85E3-BD8AD1EB1FD0}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_StaticTier3" ID="{F4E99EEA-244F-5CA6-8045-B003E9EDEDAE}">
+					<ChildrenList>
+						<Action Name="" ID="{E80F00E9-E121-50FA-8B84-22ADAFBC8581}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_StaticTier3" ID="{73FCC10D-AB52-51F8-A501-80E438D938F2}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ChargeTick2" ID="{D7612232-FEF9-5AF4-BAD2-413BC9B9E82A}">
+					<ChildrenList>
+						<Action Name="" ID="{28663078-1025-52C7-81F4-1900EEC470F3}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ChargeTick2" ID="{2ABF2E71-14A2-586D-9BD9-964AAE617ADA}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ChargeTick3" ID="{0005BA23-9312-5492-9612-60C30C91FDEB}">
+					<ChildrenList>
+						<Action Name="" ID="{35B24AA1-FEA3-531F-B5CB-A7CEC5E03013}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ChargeTick3" ID="{1D7E1765-5A15-5A8F-8A3D-C1863473D29C}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_Electrocute2" ID="{B966A31A-0505-5389-A847-5E193139CD80}">
+					<ChildrenList>
+						<Action Name="" ID="{A087F192-EB0E-59A9-B920-50A47F5937F2}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_Electrocute2" ID="{27D3633F-FFC8-5F4F-8E35-5282260023CD}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_Electrocute3" ID="{22567037-1550-50A1-8165-9F21E1E06790}">
+					<ChildrenList>
+						<Action Name="" ID="{501211BA-A656-53FF-8CB1-9285BD1613DA}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_Electrocute3" ID="{694AA3E2-A411-5153-BB94-E8443B1794B8}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_CircuitPulse2" ID="{EB690AF4-425D-5715-9A5F-A842B87F7A1D}">
+					<ChildrenList>
+						<Action Name="" ID="{59C7F34C-73DF-5FAF-9540-F28CAD42BBAA}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_CircuitPulse2" ID="{7A336EC9-C7BD-583F-ACB7-7484CC1A253E}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_CircuitPulse3" ID="{679F4171-15F7-5250-8F3C-065E414B970A}">
+					<ChildrenList>
+						<Action Name="" ID="{BC70FB9C-788A-578C-BB6D-F0C246AB18DF}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_CircuitPulse3" ID="{7D5AFEE9-26A6-5666-BF1D-F4AD875675AE}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_Footstep2" ID="{19113A12-9A20-553F-9F56-48E546AB5EA3}">
+					<ChildrenList>
+						<Action Name="" ID="{FE43DED4-9687-5DC9-95CF-7E220594336E}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_Footstep2" ID="{C54942E1-D303-54D3-AEEB-E69B6D710191}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_Footstep3" ID="{3E91CC12-8823-52B2-A1BA-BD7F30D92189}">
+					<ChildrenList>
+						<Action Name="" ID="{AEF0D7CC-1874-587E-BF5A-8F3D6AA62BB1}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_Footstep3" ID="{41B407B3-1009-5E0C-8135-3320C84A08FC}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_FootstepRun2" ID="{5AB921EE-81B7-5D6E-8F6C-F3EA3221E6CC}">
+					<ChildrenList>
+						<Action Name="" ID="{7667F027-F9D8-5137-9B5C-3DDBC85A88E0}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_FootstepRun2" ID="{4591968E-FDCF-59C0-A12C-B83C31955A95}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_FootstepRun3" ID="{FC6CA29A-52CF-5F20-B838-1B2D6E1D4144}">
+					<ChildrenList>
+						<Action Name="" ID="{FE208D13-7925-598C-AAB4-2F9B5C605557}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_FootstepRun3" ID="{BFA17FF0-420C-50FA-824A-83B69AFDA12E}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_Land2" ID="{8018EBDE-338B-5F9E-B940-CE1EE066DC24}">
+					<ChildrenList>
+						<Action Name="" ID="{4995BE7A-160B-5AAF-9932-8696C0179226}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_Land2" ID="{92527B87-88DF-55CB-B391-74B6E7B9E71D}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_Land3" ID="{6D907281-3655-587A-8027-A2177F6E3C76}">
+					<ChildrenList>
+						<Action Name="" ID="{034B23F0-CF50-53C3-A195-400CBF4D23F6}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_Land3" ID="{E23BE6FD-0326-5705-AA5F-08CC3099D1C9}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_AirJump2" ID="{7C950660-E67B-50AA-A6CE-FA7538D713E7}">
+					<ChildrenList>
+						<Action Name="" ID="{705CAAE4-92DB-5240-9A86-0268381011AC}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_AirJump2" ID="{919552F7-D011-561E-9216-AF5840344285}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_AirJump3" ID="{B74CD78C-FD93-507E-833C-C40E054B4553}">
+					<ChildrenList>
+						<Action Name="" ID="{5CC77F35-1EFD-5D76-A9B9-110C60E9E6FE}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_AirJump3" ID="{E2239D0D-EDD4-5EC6-BE73-7ED3D8E7D9A9}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ArcStepStart2" ID="{BC6C1B32-D593-55C1-91FF-69CABB37327A}">
+					<ChildrenList>
+						<Action Name="" ID="{D5AFB1D7-AD36-54B5-BCD9-20D96095F654}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ArcStepStart2" ID="{39DD37E2-2595-5F26-A16E-3A03DA55F7F3}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ArcStepStart3" ID="{1C8A20B0-0ABD-58BF-95C3-E591CD7ED406}">
+					<ChildrenList>
+						<Action Name="" ID="{3995917B-FE42-5428-A08A-23C9EE6D5C31}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ArcStepStart3" ID="{2A2B67DC-FCDE-55AC-A5ED-6F3D1F10A6E7}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ArcStepEnd2" ID="{FD8EEC35-748F-5460-8814-64C11835FF0B}">
+					<ChildrenList>
+						<Action Name="" ID="{430EB7B7-439E-50C6-9827-AB8D33CF07A9}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ArcStepEnd2" ID="{C2C82FAE-82AE-5FF7-9B7A-9F14BAE982FC}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ArcStepEnd3" ID="{1759CD5C-3ADB-5F8C-84F3-1B244CDDBFE8}">
+					<ChildrenList>
+						<Action Name="" ID="{B745AF72-D089-5642-99F4-D95C684EBA6A}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ArcStepEnd3" ID="{943943EC-2462-5FAD-BBAF-0F3AD7C51F10}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ArcStepCrackle2" ID="{DD06E78B-A2D4-5D48-9C0F-DAC9CA820DB2}">
+					<ChildrenList>
+						<Action Name="" ID="{7F2E207B-4DD3-5379-A384-F5771AC5761B}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ArcStepCrackle2" ID="{765F9A66-D7AD-5B00-8253-F0CDA9247FDE}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ArcStepCrackle3" ID="{03EF57E8-66DA-5BD3-A0D4-8B501E7EA325}">
+					<ChildrenList>
+						<Action Name="" ID="{E1B57DE9-718C-5CDA-B172-93F4AC26BE3E}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ArcStepCrackle3" ID="{A64100E9-A71B-5A50-88AB-C0066E3C7DEF}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearThrow2" ID="{CF41E589-0140-5EBA-8CD9-53B95B386F43}">
+					<ChildrenList>
+						<Action Name="" ID="{C64E62F5-FA6B-54E4-BEC0-4D8C936EBF1F}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearThrow2" ID="{DCC74E34-C7F0-5DD0-ADBF-AA39465F80E8}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearThrow3" ID="{950340FD-BB03-5F8D-A956-2624B0681AA4}">
+					<ChildrenList>
+						<Action Name="" ID="{30089DEA-01FC-5A21-B30C-90854016DB40}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearThrow3" ID="{0A15122D-0D9C-58C9-B269-0271FDD85081}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearImpact2" ID="{6249D644-6663-5D19-928F-59F847621DBB}">
+					<ChildrenList>
+						<Action Name="" ID="{6A44D4A5-6B75-58A3-A142-F6D90FEA43F6}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearImpact2" ID="{25A8E0A4-A566-55FD-9175-275F460F72CA}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearImpact3" ID="{6F7D20A1-E371-51D3-A3E9-249FFEA98E12}">
+					<ChildrenList>
+						<Action Name="" ID="{732F3647-F335-52C6-9438-0A9C8D947DDF}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearImpact3" ID="{7BA75C16-728F-5046-BEB4-D0CAD359DEF5}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearStruck2" ID="{C661EBEF-6C20-510E-9AFB-72120B0BD8CC}">
+					<ChildrenList>
+						<Action Name="" ID="{782D30A3-586E-5BE0-8E97-9C85ABF0E932}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearStruck2" ID="{D20790C4-32F0-50B5-8897-712C35A8ADCD}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearStruck3" ID="{415E4745-B8F6-5B51-8BB5-7C766EFAA6E1}">
+					<ChildrenList>
+						<Action Name="" ID="{82B2F855-5F21-56F1-B429-3DC11C0C744D}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearStruck3" ID="{45B01A4B-C333-5389-88F7-42428B3F208D}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearPulse2" ID="{398659B9-6A0E-59A5-AA91-D8DD7A950F09}">
+					<ChildrenList>
+						<Action Name="" ID="{AA68855E-C7C8-56AC-8D7D-35F939840B7A}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearPulse2" ID="{689F20B8-4E54-55CA-9288-6976BF0D9B94}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearPulse3" ID="{16242B57-5C6E-56CE-8667-EA3439149D3D}">
+					<ChildrenList>
+						<Action Name="" ID="{CAAD7D9A-CC67-54A7-B9D9-C67E5EE1ADCC}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearPulse3" ID="{AC85354F-92E0-5DD0-B5F6-DF25A4F235D9}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearCatch2" ID="{5A84DE31-A82A-596D-B742-19A1E4ADCD60}">
+					<ChildrenList>
+						<Action Name="" ID="{79E19824-3596-5F54-964E-04FACBC354DF}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearCatch2" ID="{78390134-1F00-5071-94E3-04E968FF0CF1}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearCatch3" ID="{129CF809-CBA0-5487-9116-88C6AB1B0B88}">
+					<ChildrenList>
+						<Action Name="" ID="{E6AD10E9-7D83-5CB4-96CF-091AF3452A51}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearCatch3" ID="{D2DBD96E-5A50-555A-BC9E-A6E048F1F470}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ThunderRelease2" ID="{9B5C5742-ADE1-55BD-8B0E-4A075DF97DDB}">
+					<ChildrenList>
+						<Action Name="" ID="{6564E0AD-00B3-5ED1-985A-53FE52E7CC85}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ThunderRelease2" ID="{5C9C3BCE-348E-51B1-AB2B-956A35CEFEFA}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ThunderRelease3" ID="{870C96FE-7DC4-50C0-9268-F40033792DBD}">
+					<ChildrenList>
+						<Action Name="" ID="{8BFFB09A-A49B-5D5B-9AF3-7F089A3F7C95}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ThunderRelease3" ID="{C3036457-CAEA-5CA7-A00C-7686F96403F4}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ThunderStrike2" ID="{853281A9-C4B2-5BE7-AFB5-D9307DB8E0E2}">
+					<ChildrenList>
+						<Action Name="" ID="{00232AF9-1D5A-5861-8510-F0AE822A8997}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ThunderStrike2" ID="{C8D9B257-5D02-5738-A7FA-ECF054D2601D}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_ThunderStrike3" ID="{211799FD-E629-52DA-8163-2E4721FE9229}">
+					<ChildrenList>
+						<Action Name="" ID="{D46892EA-EDD2-5EB3-B6A2-EAF2E8785AC3}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_ThunderStrike3" ID="{B6A3B35B-C3D9-5127-B473-F563BEDC1881}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearBurst2" ID="{FEDB1F96-CA56-5EBC-9C7C-696A945BE498}">
+					<ChildrenList>
+						<Action Name="" ID="{5AEE81F8-F737-54F4-A1B9-9A7E6C37A774}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearBurst2" ID="{9A10EF99-C0A3-5A9A-B521-FE3818D5D341}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_HS_SpearBurst3" ID="{B92E98E3-842A-5294-970E-FC2066F0413D}">
+					<ChildrenList>
+						<Action Name="" ID="{7FB769B5-B27E-5E8D-B119-9762D8490C6A}">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="HS_SpearBurst3" ID="{81DFF578-CA4D-5373-A6F3-43219E9C5190}" WorkUnitID="{0198650E-C446-4E51-B7D1-78C4CEE172C2}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

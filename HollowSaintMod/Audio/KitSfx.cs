@@ -69,6 +69,34 @@ namespace HollowSaint.FoundationKit.Vfx
 
         private const string FullCueZap = "Play_loader_R_shock", FullCueSnap = "Play_captain_m2_tazer_impact";
 
+        // Variation pass: cues that repeat have three takes in the custom bank. Take 1 is the original
+        // event; takes 2 and 3 are "<event>2" and "<event>3" (tools/audio/sound_takes.py keeps this list
+        // and the bank in step). Vanilla fallbacks and loops are never in this table.
+        private static readonly HashSet<string> threeTakes = new HashSet<string>
+        {
+            "Play_HS_ArcBoltCast", "Play_HS_ChainHop", "Play_HS_BoltImpact", "Play_HS_StaticTier",
+            "Play_HS_ChargeTick", "Play_HS_Electrocute", "Play_HS_CircuitPulse",
+            "Play_HS_Footstep", "Play_HS_FootstepRun", "Play_HS_Land", "Play_HS_AirJump",
+            "Play_HS_ArcStepStart", "Play_HS_ArcStepEnd", "Play_HS_ArcStepCrackle",
+            "Play_HS_SpearThrow", "Play_HS_SpearImpact", "Play_HS_SpearStruck", "Play_HS_SpearPulse",
+            "Play_HS_SpearCatch", "Play_HS_ThunderRelease", "Play_HS_ThunderStrike", "Play_HS_SpearBurst",
+        };
+        private static readonly Dictionary<string, int> lastTake = new Dictionary<string, int>();
+
+        /// <summary>Picks one of a cue's takes at random, never the same take twice in a row, so a
+        /// repeated cue does not sound like one sample on a loop. Returns the event unchanged when it
+        /// has no extra takes or the custom bank is not loaded.</summary>
+        internal static string Take(string playEvent)
+        {
+            if (playEvent == null || !CustomSoundBank.Ready || !threeTakes.Contains(playEvent)) return playEvent;
+            int last;
+            bool played = lastTake.TryGetValue(playEvent, out last);
+            int pick = UnityEngine.Random.Range(0, played ? 2 : 3);
+            if (played && pick >= last) pick++;
+            lastTake[playEvent] = pick;
+            return pick == 0 ? playEvent : playEvent + (pick + 1);
+        }
+
         /// <summary>Short existing-bank layers; fallback beats already use these sounds.</summary>
         private static string ExtraFor(Beat beat)
         {
@@ -134,7 +162,7 @@ namespace HollowSaint.FoundationKit.Vfx
             if (CustomSoundBank.Ready && source) Util.PlaySound("Stop_HS_ThunderTelegraph", source);
         }
 
-        private static string Sound(string custom, string fallback) => CustomSoundBank.Ready ? custom : fallback;
+        private static string Sound(string custom, string fallback) => CustomSoundBank.Ready ? Take(custom) : fallback;
 
         internal static void LoadBanks()
         {
@@ -223,9 +251,9 @@ namespace HollowSaint.FoundationKit.Vfx
                 if (lastPlayed.Count > 64) lastPlayed.Clear();
                 lastPlayed[key] = now;
             }
-            Util.PlaySound(name, source);
+            Util.PlaySound(Take(name), source);
             string extra = ExtraFor(beat);
-            if (extra != null && AllowExtra(beat, source, persistentSource)) Util.PlaySound(extra, source);
+            if (extra != null && AllowExtra(beat, source, persistentSource)) Util.PlaySound(Take(extra), source);
         }
     }
 }

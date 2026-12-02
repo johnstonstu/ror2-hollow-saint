@@ -1755,6 +1755,1426 @@
 						<ActiveSource Name="ArcStepCrackle" ID="{B921DBAA-AF7A-5F91-ABC2-CD443DE915E7}" Platform="Linked" />
 					</ActiveSourceList>
 				</Sound>
+				<Sound Name="HS_ArcBoltCast2" ID="{62BFA793-8672-52EA-8F9B-B59DEB0464A1}" ShortID="721708193">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Volume" Type="Real64" Value="5.0" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ArcBoltCast2" ID="{0A3300FC-7DCA-52E9-8B2F-291C35415DB5}">
+							<Language>SFX</Language>
+							<AudioFile>ArcBoltCast2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="192067442" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ArcBoltCast2" ID="{0A3300FC-7DCA-52E9-8B2F-291C35415DB5}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ArcBoltCast3" ID="{DF312840-E531-5853-9A02-DF70B9655E76}" ShortID="962944630">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Volume" Type="Real64" Value="5.0" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ArcBoltCast3" ID="{1816B2E8-99C8-526B-A0DA-FF607D3E584A}">
+							<Language>SFX</Language>
+							<AudioFile>ArcBoltCast3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="319545326" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ArcBoltCast3" ID="{1816B2E8-99C8-526B-A0DA-FF607D3E584A}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ChainHop2" ID="{4F7AE001-51F8-5D1A-A049-17613C359ED7}" ShortID="1010147031">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ChainHop2" ID="{AC7B7DEB-E203-59A0-9DF3-A951CB384964}">
+							<Language>SFX</Language>
+							<AudioFile>ChainHop2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="948672390" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ChainHop2" ID="{AC7B7DEB-E203-59A0-9DF3-A951CB384964}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ChainHop3" ID="{783A8281-08D8-55AD-9F54-28C065DBAF39}" ShortID="635154233">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ChainHop3" ID="{25C94B12-687C-5236-B693-71A4E52EAA92}">
+							<Language>SFX</Language>
+							<AudioFile>ChainHop3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="678939772" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ChainHop3" ID="{25C94B12-687C-5236-B693-71A4E52EAA92}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_BoltImpact2" ID="{F5DD572C-76E7-5BFC-BDF3-F0DA1F81AF93}" ShortID="528592787">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Volume" Type="Real64" Value="4.0" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="BoltImpact2" ID="{77216F32-3180-5082-8ABD-3505DA225CE6}">
+							<Language>SFX</Language>
+							<AudioFile>BoltImpact2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="310378085" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="BoltImpact2" ID="{77216F32-3180-5082-8ABD-3505DA225CE6}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_BoltImpact3" ID="{674B8AED-7797-54D3-8078-63FB503FE90D}" ShortID="272623885">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Volume" Type="Real64" Value="4.0" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="BoltImpact3" ID="{C19DC886-FAE9-5DE0-854C-2A555C9366A1}">
+							<Language>SFX</Language>
+							<AudioFile>BoltImpact3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="541816095" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="BoltImpact3" ID="{C19DC886-FAE9-5DE0-854C-2A555C9366A1}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_StaticTier2" ID="{C5AFCF02-7BB4-551C-85E3-BD8AD1EB1FD0}" ShortID="300621776">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="StaticTier2" ID="{E9A5B2EE-6E1E-5661-B39E-5CBF8F93D45B}">
+							<Language>SFX</Language>
+							<AudioFile>StaticTier2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="933932944" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="StaticTier2" ID="{E9A5B2EE-6E1E-5661-B39E-5CBF8F93D45B}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_StaticTier3" ID="{73FCC10D-AB52-51F8-A501-80E438D938F2}" ShortID="953759986">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="StaticTier3" ID="{08F89BCA-5A20-50C6-9AF6-1797A2A21695}">
+							<Language>SFX</Language>
+							<AudioFile>StaticTier3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="144273653" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="StaticTier3" ID="{08F89BCA-5A20-50C6-9AF6-1797A2A21695}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ChargeTick2" ID="{2ABF2E71-14A2-586D-9BD9-964AAE617ADA}" ShortID="778140378">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Volume" Type="Real64" Value="3.0" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ChargeTick2" ID="{3EA60673-B6D9-5682-AA6C-425DB68121CA}">
+							<Language>SFX</Language>
+							<AudioFile>ChargeTick2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="654875725" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ChargeTick2" ID="{3EA60673-B6D9-5682-AA6C-425DB68121CA}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ChargeTick3" ID="{1D7E1765-5A15-5A8F-8A3D-C1863473D29C}" ShortID="880005788">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Volume" Type="Real64" Value="3.0" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ChargeTick3" ID="{3AEFE041-81B0-5D10-9AF1-0B07528FFA23}">
+							<Language>SFX</Language>
+							<AudioFile>ChargeTick3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="120686433" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ChargeTick3" ID="{3AEFE041-81B0-5D10-9AF1-0B07528FFA23}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_Electrocute2" ID="{27D3633F-FFC8-5F4F-8E35-5282260023CD}" ShortID="637543373">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Electrocute2" ID="{509F625D-298D-5D23-A242-63E462045FD5}">
+							<Language>SFX</Language>
+							<AudioFile>Electrocute2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="506966279" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Electrocute2" ID="{509F625D-298D-5D23-A242-63E462045FD5}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_Electrocute3" ID="{694AA3E2-A411-5153-BB94-E8443B1794B8}" ShortID="991401144">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Electrocute3" ID="{E6C1233F-E6CB-5B84-B0F3-3C259CC52181}">
+							<Language>SFX</Language>
+							<AudioFile>Electrocute3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="969069238" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Electrocute3" ID="{E6C1233F-E6CB-5B84-B0F3-3C259CC52181}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_CircuitPulse2" ID="{7A336EC9-C7BD-583F-ACB7-7484CC1A253E}" ShortID="203040062">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Volume" Type="Real64" Value="4.0" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="CircuitPulse2" ID="{DB1A8AFD-778F-550A-8EFF-71490546F073}">
+							<Language>SFX</Language>
+							<AudioFile>CircuitPulse2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="583931645" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="CircuitPulse2" ID="{DB1A8AFD-778F-550A-8EFF-71490546F073}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_CircuitPulse3" ID="{7D5AFEE9-26A6-5666-BF1D-F4AD875675AE}" ShortID="123106734">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Volume" Type="Real64" Value="4.0" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="CircuitPulse3" ID="{277E53F9-6675-56BB-B59A-E2F40358052E}">
+							<Language>SFX</Language>
+							<AudioFile>CircuitPulse3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="740752727" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="CircuitPulse3" ID="{277E53F9-6675-56BB-B59A-E2F40358052E}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_Footstep2" ID="{C54942E1-D303-54D3-AEEB-E69B6D710191}" ShortID="762380689">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="55" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Footstep2" ID="{322FF227-B179-5930-BC7D-5A79FA97DF3E}">
+							<Language>SFX</Language>
+							<AudioFile>Footstep2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="949315477" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Footstep2" ID="{322FF227-B179-5930-BC7D-5A79FA97DF3E}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_Footstep3" ID="{41B407B3-1009-5E0C-8135-3320C84A08FC}" ShortID="139069692">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="55" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Footstep3" ID="{CE6BD54C-5861-5326-A076-79E413FD0013}">
+							<Language>SFX</Language>
+							<AudioFile>Footstep3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="38420159" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Footstep3" ID="{CE6BD54C-5861-5326-A076-79E413FD0013}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_FootstepRun2" ID="{4591968E-FDCF-59C0-A12C-B83C31955A95}" ShortID="831871637">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="55" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="FootstepRun2" ID="{C055535B-5D2F-59DD-9185-4F746E30E9D9}">
+							<Language>SFX</Language>
+							<AudioFile>FootstepRun2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="768201268" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="FootstepRun2" ID="{C055535B-5D2F-59DD-9185-4F746E30E9D9}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_FootstepRun3" ID="{BFA17FF0-420C-50FA-824A-83B69AFDA12E}" ShortID="452829486">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="55" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="FootstepRun3" ID="{8E38A924-F465-5A6F-AC19-C9D476BCEEF1}">
+							<Language>SFX</Language>
+							<AudioFile>FootstepRun3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="732351537" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="FootstepRun3" ID="{8E38A924-F465-5A6F-AC19-C9D476BCEEF1}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_Land2" ID="{92527B87-88DF-55CB-B391-74B6E7B9E71D}" ShortID="666494749">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Land2" ID="{EB4348B5-E419-5011-A767-9D2058127098}">
+							<Language>SFX</Language>
+							<AudioFile>Land2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="920175522" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Land2" ID="{EB4348B5-E419-5011-A767-9D2058127098}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_Land3" ID="{E23BE6FD-0326-5705-AA5F-08CC3099D1C9}" ShortID="815387081">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Land3" ID="{B74E0000-199C-53BC-B2B6-B4D5444CF9BA}">
+							<Language>SFX</Language>
+							<AudioFile>Land3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="596533557" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Land3" ID="{B74E0000-199C-53BC-B2B6-B4D5444CF9BA}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_AirJump2" ID="{919552F7-D011-561E-9216-AF5840344285}" ShortID="3424901">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="AirJump2" ID="{2B1D6919-ED93-5838-A9E1-8CA4BB4A156A}">
+							<Language>SFX</Language>
+							<AudioFile>AirJump2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="1039884137" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="AirJump2" ID="{2B1D6919-ED93-5838-A9E1-8CA4BB4A156A}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_AirJump3" ID="{E2239D0D-EDD4-5EC6-BE73-7ED3D8E7D9A9}" ShortID="417847721">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="AirJump3" ID="{1064624C-D0C5-56B3-A643-C6B008643458}">
+							<Language>SFX</Language>
+							<AudioFile>AirJump3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="451398948" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="AirJump3" ID="{1064624C-D0C5-56B3-A643-C6B008643458}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ArcStepStart2" ID="{39DD37E2-2595-5F26-A16E-3A03DA55F7F3}" ShortID="441841651">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Volume" Type="Real64" Value="2.0" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ArcStepStart2" ID="{87355518-510F-5D85-9C49-25FDC12F4F90}">
+							<Language>SFX</Language>
+							<AudioFile>ArcStepStart2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="182674671" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ArcStepStart2" ID="{87355518-510F-5D85-9C49-25FDC12F4F90}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ArcStepStart3" ID="{2A2B67DC-FCDE-55AC-A5ED-6F3D1F10A6E7}" ShortID="521184999">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Volume" Type="Real64" Value="2.0" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ArcStepStart3" ID="{2B7D809C-6A3C-5F02-88E4-DEEA15AF96F0}">
+							<Language>SFX</Language>
+							<AudioFile>ArcStepStart3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="604062950" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ArcStepStart3" ID="{2B7D809C-6A3C-5F02-88E4-DEEA15AF96F0}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ArcStepEnd2" ID="{C2C82FAE-82AE-5FF7-9B7A-9F14BAE982FC}" ShortID="988381948">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ArcStepEnd2" ID="{2F12162B-C45E-5328-82CC-5DF35A588CCA}">
+							<Language>SFX</Language>
+							<AudioFile>ArcStepEnd2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="96653856" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ArcStepEnd2" ID="{2F12162B-C45E-5328-82CC-5DF35A588CCA}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ArcStepEnd3" ID="{943943EC-2462-5FAD-BBAF-0F3AD7C51F10}" ShortID="398794512">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ArcStepEnd3" ID="{0AC8229A-DAEF-5C79-81AD-A8851F213BC2}">
+							<Language>SFX</Language>
+							<AudioFile>ArcStepEnd3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="1012411421" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ArcStepEnd3" ID="{0AC8229A-DAEF-5C79-81AD-A8851F213BC2}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ArcStepCrackle2" ID="{765F9A66-D7AD-5B00-8253-F0CDA9247FDE}" ShortID="690257886">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ArcStepCrackle2" ID="{64A30DEE-2B61-5E9C-BADB-4C8DC1AE6ED0}">
+							<Language>SFX</Language>
+							<AudioFile>ArcStepCrackle2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="117043149" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ArcStepCrackle2" ID="{64A30DEE-2B61-5E9C-BADB-4C8DC1AE6ED0}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ArcStepCrackle3" ID="{A64100E9-A71B-5A50-88AB-C0066E3C7DEF}" ShortID="775716335">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ArcStepCrackle3" ID="{528F1602-DC6B-5EF8-A114-AD51FF2008B1}">
+							<Language>SFX</Language>
+							<AudioFile>ArcStepCrackle3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="509093793" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ArcStepCrackle3" ID="{528F1602-DC6B-5EF8-A114-AD51FF2008B1}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearThrow2" ID="{DCC74E34-C7F0-5DD0-ADBF-AA39465F80E8}" ShortID="106922216">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64" Value="4.0" />
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearThrow2" ID="{092F1FBA-2AB5-5F6D-A5A7-2E1BBFFDCF14}">
+							<Language>SFX</Language>
+							<AudioFile>SpearThrow2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="31485376" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearThrow2" ID="{092F1FBA-2AB5-5F6D-A5A7-2E1BBFFDCF14}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearThrow3" ID="{0A15122D-0D9C-58C9-B269-0271FDD85081}" ShortID="1037586561">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64" Value="4.0" />
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearThrow3" ID="{2A4CE7E3-B69C-5789-8A97-A496DD6083EB}">
+							<Language>SFX</Language>
+							<AudioFile>SpearThrow3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="679765663" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearThrow3" ID="{2A4CE7E3-B69C-5789-8A97-A496DD6083EB}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearImpact2" ID="{25A8E0A4-A566-55FD-9175-275F460F72CA}" ShortID="101675722">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearImpact2" ID="{D6BFC459-21AA-5027-AFA6-C5396E61A651}">
+							<Language>SFX</Language>
+							<AudioFile>SpearImpact2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="504718891" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearImpact2" ID="{D6BFC459-21AA-5027-AFA6-C5396E61A651}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearImpact3" ID="{7BA75C16-728F-5046-BEB4-D0CAD359DEF5}" ShortID="324656885">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearImpact3" ID="{A5847423-09AE-5D1B-93AC-B9E322D487B3}">
+							<Language>SFX</Language>
+							<AudioFile>SpearImpact3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="391098938" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearImpact3" ID="{A5847423-09AE-5D1B-93AC-B9E322D487B3}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearStruck2" ID="{D20790C4-32F0-50B5-8897-712C35A8ADCD}" ShortID="900246989">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearStruck2" ID="{8B8F500C-C558-567D-AF1D-297FAE4D27AC}">
+							<Language>SFX</Language>
+							<AudioFile>SpearStruck2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="807416990" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearStruck2" ID="{8B8F500C-C558-567D-AF1D-297FAE4D27AC}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearStruck3" ID="{45B01A4B-C333-5389-88F7-42428B3F208D}" ShortID="188686477">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearStruck3" ID="{6DEDE8E1-2440-5963-980C-E86406F38130}">
+							<Language>SFX</Language>
+							<AudioFile>SpearStruck3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="482477673" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearStruck3" ID="{6DEDE8E1-2440-5963-980C-E86406F38130}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearPulse2" ID="{689F20B8-4E54-55CA-9288-6976BF0D9B94}" ShortID="1057856404">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearPulse2" ID="{714304E2-9539-5CCB-AF11-8CA4E644808A}">
+							<Language>SFX</Language>
+							<AudioFile>SpearPulse2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="43449377" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearPulse2" ID="{714304E2-9539-5CCB-AF11-8CA4E644808A}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearPulse3" ID="{AC85354F-92E0-5DD0-B5F6-DF25A4F235D9}" ShortID="619853273">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearPulse3" ID="{CFD3F2B8-27B3-5D98-A3FF-CE208D1E681B}">
+							<Language>SFX</Language>
+							<AudioFile>SpearPulse3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="448472232" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearPulse3" ID="{CFD3F2B8-27B3-5D98-A3FF-CE208D1E681B}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearCatch2" ID="{78390134-1F00-5071-94E3-04E968FF0CF1}" ShortID="687803633">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearCatch2" ID="{20FA50A9-CCF2-5302-83A2-3F098946CB1C}">
+							<Language>SFX</Language>
+							<AudioFile>SpearCatch2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="240856920" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearCatch2" ID="{20FA50A9-CCF2-5302-83A2-3F098946CB1C}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearCatch3" ID="{D2DBD96E-5A50-555A-BC9E-A6E048F1F470}" ShortID="150074480">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearCatch3" ID="{64871D1B-B8A0-545C-AD4E-DAA5E1522648}">
+							<Language>SFX</Language>
+							<AudioFile>SpearCatch3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="1072046830" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearCatch3" ID="{64871D1B-B8A0-545C-AD4E-DAA5E1522648}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ThunderRelease2" ID="{5C9C3BCE-348E-51B1-AB2B-956A35CEFEFA}" ShortID="902758138">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ThunderRelease2" ID="{A130693B-E3F9-5A89-83C8-CC0CE8A40DF9}">
+							<Language>SFX</Language>
+							<AudioFile>ThunderRelease2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="480604077" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ThunderRelease2" ID="{A130693B-E3F9-5A89-83C8-CC0CE8A40DF9}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ThunderRelease3" ID="{C3036457-CAEA-5CA7-A00C-7686F96403F4}" ShortID="962855924">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ThunderRelease3" ID="{2A2E2987-9A10-5790-8094-1772CF8E3F42}">
+							<Language>SFX</Language>
+							<AudioFile>ThunderRelease3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="882131628" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ThunderRelease3" ID="{2A2E2987-9A10-5790-8094-1772CF8E3F42}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ThunderStrike2" ID="{C8D9B257-5D02-5738-A7FA-ECF054D2601D}" ShortID="349331485">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ThunderStrike2" ID="{F13666D8-0EE8-5AC5-BC48-AEFC7235190D}">
+							<Language>SFX</Language>
+							<AudioFile>ThunderStrike2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="338151715" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ThunderStrike2" ID="{F13666D8-0EE8-5AC5-BC48-AEFC7235190D}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_ThunderStrike3" ID="{B6A3B35B-C3D9-5127-B473-F563BEDC1881}" ShortID="1054611585">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ThunderStrike3" ID="{F0EC16F1-748F-590D-8951-A8C369049506}">
+							<Language>SFX</Language>
+							<AudioFile>ThunderStrike3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="74518326" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ThunderStrike3" ID="{F0EC16F1-748F-590D-8951-A8C369049506}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearBurst2" ID="{9A10EF99-C0A3-5A9A-B521-FE3818D5D341}" ShortID="416666433">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearBurst2" ID="{2A706BA9-9834-5459-838B-4855B0D8E0FB}">
+							<Language>SFX</Language>
+							<AudioFile>SpearBurst2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="199786766" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearBurst2" ID="{2A706BA9-9834-5459-838B-4855B0D8E0FB}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="HS_SpearBurst3" ID="{81DFF578-CA4D-5373-A6F3-43219E9C5190}" ShortID="513560976">
+					<PropertyList>
+						<Property Name="OverridePositioning" Type="bool" Value="True" />
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True" />
+						<Property Name="3DSpatialization" Type="int16" Value="1" />
+						<Property Name="EnableAttenuation" Type="bool" Value="True" />
+						<Property Name="Priority" Type="int16" Value="85" />
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{A335D2D6-8BDE-41CE-8A37-330394C781C9}" />
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX_BUS" ID="{238451CA-7226-4DFA-BEB5-3AB191D75E11}" WorkUnitID="{87EC3D84-4047-42A2-951D-9F25ADCA763C}" />
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="HS_Spatial" ID="{E0AE37D8-526C-589F-AEC5-4BBC70C0C152}" WorkUnitID="{51C53725-BB21-47AB-A065-E4D90AFEF87D}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SpearBurst3" ID="{00E2EBBD-1E2B-5246-B2D4-41BDD20CF623}">
+							<Language>SFX</Language>
+							<AudioFile>SpearBurst3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="12973654" />
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SpearBurst3" ID="{00E2EBBD-1E2B-5246-B2D4-41BDD20CF623}" Platform="Linked" />
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</AudioObjects>

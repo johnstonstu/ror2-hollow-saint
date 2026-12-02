@@ -67,7 +67,7 @@ namespace HollowSaint.FoundationKit.Thundercloud
                 }
                 crown = StormVisualPrimitives.Ring(transform, palette);
                 glow = root.AddComponent<Light>(); glow.color = palette.Arc; glow.range = radius; glow.shadows = LightShadows.None;
-                Util.PlaySound(CustomSoundBank.Ready ? "Play_HS_ThunderRelease" : "Play_loader_R_shock", gameObject);
+                Util.PlaySound(CustomSoundBank.Ready ? KitSfx.Take("Play_HS_ThunderRelease") : "Play_loader_R_shock", gameObject);
             }
             catch (System.Exception error) { Plugin.Log.LogWarning("HOLLOW_SAINT_THUNDERCLOUD_VISUAL " + error); Destroy(gameObject); }
         }

@@ -36,6 +36,11 @@ for _step, _seconds in enumerate((.34, .36, .39, .42, .6), 1):
 for _step, _seconds in enumerate((.35, .5, .9), 1):
     ROLES[f'GazeSurgeHit{_step}'] = (_seconds,)
 ROLES.update(OrbChargeStart=(.55,), OrbChargeLoop=(2.,), OrbThrow=(.48,), ArcStepCrackle=(.22,))
+# Variation pass: takes 2 and 3 keep take 1's exact length (sound_takes.py).
+from sound_takes import TAKES as _TAKES
+for _name in _TAKES:
+    for _take in (2, 3):
+        ROLES[f'{_name}{_take}'] = ROLES[_name]
 
 ROOT = Path(__file__).resolve().parents[2]
 PROJECT = ROOT / "art/audio/HollowSaintAudio"

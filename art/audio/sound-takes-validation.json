@@ -1,0 +1,13 @@
+{
+  "result": "SOUND_TAKES_PASS",
+  "baseline_sha256": "6281E59F1FC6CB0A40E31A71A3FAF649DA8EDE1F8156477F8EF3E34407DC1F56",
+  "bank_sha256": "20819365AC6C7FEA91A90F0270EDC1F755432C9E0BC6F5AB68463525CAC7074D",
+  "bank_bytes": 4487492,
+  "unchanged_media": 54,
+  "unchanged_routing_objects": 175,
+  "restored_media": 0,
+  "added_media": 44,
+  "takes_within_one_step": 4,
+  "cues_with_takes": 22,
+  "limits": "Offline source/bank validation; the in-game mix and feel need a playtest."
+}

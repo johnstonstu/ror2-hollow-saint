@@ -1,11 +1,11 @@
 {
   "bank_version": 150,
-  "bytes": 2842176,
-  "sha256": "6281e59f1fc6cb0a40e31a71a3faf649da8ede1f8156477f8ef3e34407dc1f56",
-  "events": 60,
+  "bytes": 4487492,
+  "sha256": "20819365ac6c7fea91a90f0270edc1f755432c9e0bc6f5ab68463525cac7074d",
+  "events": 104,
   "local_stop_actions": 6,
   "infinite_loops": 5,
-  "embedded_pcm_sources": 54,
+  "embedded_pcm_sources": 98,
   "bus_reference": 213475909,
   "owned_busses": 0,
   "source_clipping": [
@@ -15,8 +15,28 @@
       "clipped_samples": 0
     },
     {
+      "name": "AirJump2",
+      "peak_pcm16": 6435,
+      "clipped_samples": 0
+    },
+    {
+      "name": "AirJump3",
+      "peak_pcm16": 6980,
+      "clipped_samples": 0
+    },
+    {
       "name": "ArcBoltCast",
       "peak_pcm16": 6226,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ArcBoltCast2",
+      "peak_pcm16": 5815,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ArcBoltCast3",
+      "peak_pcm16": 5033,
       "clipped_samples": 0
     },
     {
@@ -25,8 +45,28 @@
       "clipped_samples": 0
     },
     {
+      "name": "ArcStepCrackle2",
+      "peak_pcm16": 2328,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ArcStepCrackle3",
+      "peak_pcm16": 2300,
+      "clipped_samples": 0
+    },
+    {
       "name": "ArcStepEnd",
       "peak_pcm16": 4587,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ArcStepEnd2",
+      "peak_pcm16": 3421,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ArcStepEnd3",
+      "peak_pcm16": 4517,
       "clipped_samples": 0
     },
     {
@@ -35,8 +75,28 @@
       "clipped_samples": 0
     },
     {
+      "name": "ArcStepStart2",
+      "peak_pcm16": 5739,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ArcStepStart3",
+      "peak_pcm16": 5961,
+      "clipped_samples": 0
+    },
+    {
       "name": "BoltImpact",
       "peak_pcm16": 4299,
+      "clipped_samples": 0
+    },
+    {
+      "name": "BoltImpact2",
+      "peak_pcm16": 2562,
+      "clipped_samples": 0
+    },
+    {
+      "name": "BoltImpact3",
+      "peak_pcm16": 2708,
       "clipped_samples": 0
     },
     {
@@ -45,8 +105,28 @@
       "clipped_samples": 0
     },
     {
+      "name": "ChainHop2",
+      "peak_pcm16": 3124,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ChainHop3",
+      "peak_pcm16": 3303,
+      "clipped_samples": 0
+    },
+    {
       "name": "ChargeTick",
       "peak_pcm16": 3277,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ChargeTick2",
+      "peak_pcm16": 4096,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ChargeTick3",
+      "peak_pcm16": 2661,
       "clipped_samples": 0
     },
     {
@@ -70,6 +150,16 @@
       "clipped_samples": 0
     },
     {
+      "name": "CircuitPulse2",
+      "peak_pcm16": 2942,
+      "clipped_samples": 0
+    },
+    {
+      "name": "CircuitPulse3",
+      "peak_pcm16": 3507,
+      "clipped_samples": 0
+    },
+    {
       "name": "CircuitUnfold",
       "peak_pcm16": 7209,
       "clipped_samples": 0
@@ -77,6 +167,16 @@
     {
       "name": "Electrocute",
       "peak_pcm16": 7536,
+      "clipped_samples": 0
+    },
+    {
+      "name": "Electrocute2",
+      "peak_pcm16": 7069,
+      "clipped_samples": 0
+    },
+    {
+      "name": "Electrocute3",
+      "peak_pcm16": 6479,
       "clipped_samples": 0
     },
     {
@@ -100,8 +200,28 @@
       "clipped_samples": 0
     },
     {
+      "name": "Footstep2",
+      "peak_pcm16": 2639,
+      "clipped_samples": 0
+    },
+    {
+      "name": "Footstep3",
+      "peak_pcm16": 2856,
+      "clipped_samples": 0
+    },
+    {
       "name": "FootstepRun",
       "peak_pcm16": 3932,
+      "clipped_samples": 0
+    },
+    {
+      "name": "FootstepRun2",
+      "peak_pcm16": 2796,
+      "clipped_samples": 0
+    },
+    {
+      "name": "FootstepRun3",
+      "peak_pcm16": 3295,
       "clipped_samples": 0
     },
     {
@@ -190,6 +310,16 @@
       "clipped_samples": 0
     },
     {
+      "name": "Land2",
+      "peak_pcm16": 3549,
+      "clipped_samples": 0
+    },
+    {
+      "name": "Land3",
+      "peak_pcm16": 3523,
+      "clipped_samples": 0
+    },
+    {
       "name": "MeterFull",
       "peak_pcm16": 5898,
       "clipped_samples": 0
@@ -215,8 +345,28 @@
       "clipped_samples": 0
     },
     {
+      "name": "SpearBurst2",
+      "peak_pcm16": 19295,
+      "clipped_samples": 0
+    },
+    {
+      "name": "SpearBurst3",
+      "peak_pcm16": 19806,
+      "clipped_samples": 0
+    },
+    {
       "name": "SpearCatch",
       "peak_pcm16": 7864,
+      "clipped_samples": 0
+    },
+    {
+      "name": "SpearCatch2",
+      "peak_pcm16": 8380,
+      "clipped_samples": 0
+    },
+    {
+      "name": "SpearCatch3",
+      "peak_pcm16": 7223,
       "clipped_samples": 0
     },
     {
@@ -235,8 +385,28 @@
       "clipped_samples": 0
     },
     {
+      "name": "SpearImpact2",
+      "peak_pcm16": 20308,
+      "clipped_samples": 0
+    },
+    {
+      "name": "SpearImpact3",
+      "peak_pcm16": 20813,
+      "clipped_samples": 0
+    },
+    {
       "name": "SpearPulse",
       "peak_pcm16": 1638,
+      "clipped_samples": 0
+    },
+    {
+      "name": "SpearPulse2",
+      "peak_pcm16": 1869,
+      "clipped_samples": 0
+    },
+    {
+      "name": "SpearPulse3",
+      "peak_pcm16": 1861,
       "clipped_samples": 0
     },
     {
@@ -250,8 +420,28 @@
       "clipped_samples": 0
     },
     {
+      "name": "SpearStruck2",
+      "peak_pcm16": 10499,
+      "clipped_samples": 0
+    },
+    {
+      "name": "SpearStruck3",
+      "peak_pcm16": 7594,
+      "clipped_samples": 0
+    },
+    {
       "name": "SpearThrow",
       "peak_pcm16": 7209,
+      "clipped_samples": 0
+    },
+    {
+      "name": "SpearThrow2",
+      "peak_pcm16": 7595,
+      "clipped_samples": 0
+    },
+    {
+      "name": "SpearThrow3",
+      "peak_pcm16": 7141,
       "clipped_samples": 0
     },
     {
@@ -265,13 +455,43 @@
       "clipped_samples": 0
     },
     {
+      "name": "StaticTier2",
+      "peak_pcm16": 1566,
+      "clipped_samples": 0
+    },
+    {
+      "name": "StaticTier3",
+      "peak_pcm16": 1499,
+      "clipped_samples": 0
+    },
+    {
       "name": "ThunderRelease",
       "peak_pcm16": 6553,
       "clipped_samples": 0
     },
     {
+      "name": "ThunderRelease2",
+      "peak_pcm16": 5930,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ThunderRelease3",
+      "peak_pcm16": 6606,
+      "clipped_samples": 0
+    },
+    {
       "name": "ThunderStrike",
       "peak_pcm16": 11626,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ThunderStrike2",
+      "peak_pcm16": 11494,
+      "clipped_samples": 0
+    },
+    {
+      "name": "ThunderStrike3",
+      "peak_pcm16": 11807,
       "clipped_samples": 0
     },
     {
